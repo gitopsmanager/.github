@@ -17,6 +17,7 @@ own.
    [agreement](https://github.com/gitopsmanager/cla/blob/main/CLA.md) and one
    sentence to post as a comment. You keep ownership of your work. How it
    works is in the [cla repository](https://github.com/gitopsmanager/cla).
+   If the bot hasn't commented within a few minutes, comment `recheck`.
 5. **Review.** A maintainer reads every change before it is merged. Pushing
    new commits after an approval asks for the review again.
 

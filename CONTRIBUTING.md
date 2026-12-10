@@ -12,12 +12,18 @@ own.
    you never need access to anything of ours.
 3. **Open a pull request** to `main`. Say what the change does and what you
    tested it on: the cloud, the versions and the date.
-4. **Sign the Contributor License Agreement.** A bot comments on your first
-   pull request to a repository with the
-   [agreement](https://github.com/gitopsmanager/cla/blob/main/CLA.md) and one
-   sentence to post as a comment. You keep ownership of your work. How it
-   works is in the [cla repository](https://github.com/gitopsmanager/cla).
-   If the bot hasn't commented within a few minutes, comment `recheck`.
+4. **Sign the Contributor License Agreement**, once for each repository you
+   contribute to. Read the
+   [agreement](https://github.com/gitopsmanager/cla/blob/main/CLA.md), then
+   post this sentence as a comment on your pull request, exactly as written:
+
+   > I have read the GitOps Manager Contributor License Agreement at https://github.com/gitopsmanager/cla/blob/main/CLA.md and I hereby sign it.
+
+   You keep ownership of your work. If you don't, a bot asks within the hour.
+   Once you have signed, the `cla` check on a later pull request or on new
+   commits turns green within the hour: comment `recheck` to have it look at
+   once. How it works is in the
+   [cla repository](https://github.com/gitopsmanager/cla).
 5. **Review.** A maintainer reads every change before it is merged. Pushing
    new commits after an approval asks for the review again.
 
